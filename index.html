@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>فروشگاه 110 | فروشگاه تخصصی قاب و آلبوم عکس</title>
+<meta name="description" content="فروشگاه 110؛ خرید قاب عکس، آلبوم و محصولات هنری با کیفیت بالا">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ══════════ هدر ══════════ -->
+<header class="header" id="header">
+  <div class="container header__inner">
+    <button class="icon-btn burger" id="burger" aria-label="منو">
+      <svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+
+    <a href="#" class="logo">
+      <span class="logo__mark">
+        <svg viewBox="0 0 32 32">
+          <rect x="4" y="4" width="24" height="24" rx="3"/>
+          <rect x="9" y="9" width="14" height="14" rx="1.5"/>
+          <circle cx="16" cy="16" r="3"/>
+        </svg>
+      </span>
+      <span class="logo__text">فروشگاه 110<small>قاب، آلبوم و محصولات هنری</small></span>
+    </a>
+
+    <nav class="nav" id="nav">
+      <a href="#products" class="nav__link active">محصولات</a>
+      <a href="#special" class="nav__link">پیشنهاد ویژه</a>
+      <a href="#categories" class="nav__link">دسته‌بندی</a>
+      <a href="#story" class="nav__link">درباره ما</a>
+      <a href="#testimonials" class="nav__link">نظرات</a>
+      <a href="#faq" class="nav__link">سوالات</a>
+    </nav>
+
+    <div class="header__actions">
+      <div class="search">
+        <svg class="search__icon" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+        <input type="search" id="searchInput" placeholder="جستجوی قاب، آلبوم…" aria-label="جستجو">
+      </div>
+      <button class="icon-btn cart-btn" id="cartBtn" aria-label="سبد خرید">
+        <svg viewBox="0 0 24 24"><path d="M6 6h15l-1.6 9.5a2 2 0 0 1-2 1.6H9.2a2 2 0 0 1-2-1.7L5.4 4.5A1.5 1.5 0 0 0 3.9 3.2H2"/><circle cx="9.5" cy="20" r="1.4"/><circle cx="17.5" cy="20" r="1.4"/></svg>
+        <span class="cart-badge" id="cartBadge">۰</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ══════════ هیرو ══════════ -->
+<section class="hero">
+  <div class="container hero__inner">
+    <div class="hero__content">
+      <span class="pill">✦ ساخت دست، طراحی سفارشی</span>
+      <h1 class="hero__title">خاطراتت را <em>قاب</em> کن</h1>
+      <p class="hero__text">مجموعه‌ای منتخب از قاب‌های چوبی، فلزی و آلبوم‌های دست‌ساز با کیفیت آرشیوی. هر قاب، یک اثر؛ هر آلبوم، یک روایت.</p>
+      <div class="hero__cta">
+        <a href="#products" class="btn btn--primary">مشاهده محصولات</a>
+        <a href="#categories" class="btn btn--ghost">دسته‌بندی‌ها</a>
+      </div>
+      <ul class="hero__stats">
+        <li><strong>+۲٬۴۰۰</strong><span>سفارش موفق</span></li>
+        <li><strong>۴.۹</strong><span>امتیاز کاربران</span></li>
+        <li><strong>۱۸</strong><span>سال تجربه</span></li>
+      </ul>
+    </div>
+    <div class="hero__art" aria-hidden="true">
+      <div class="frame frame--back"></div>
+      <div class="frame frame--front"><div class="frame__photo"></div></div>
+      <div class="hero__glow"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ نوار اعلان ══════════ -->
+<div class="announce">
+  <div class="container announce__inner">
+    <span>🎁 ارسال رایگان برای سفارش‌های بالای ۲ میلیون تومان</span>
+    <span class="announce__sep">•</span>
+    <span>⏳ پیشنهاد ویژه امروز: ۲۰٪ تخفیف روی آلبوم‌های چرمی</span>
+  </div>
+</div>
+
+<!-- ══════════ دسته‌بندی ══════════ -->
+<section class="section" id="categories">
+  <div class="container">
+    <div class="section__head">
+      <h2 class="section__title">دسته‌بندی‌ها</h2>
+      <p class="section__sub">بر اساس سلیقه و فضای خود انتخاب کنید</p>
+    </div>
+    <div class="cat-grid" id="catGrid"></div>
+  </div>
+</section>
+
+<!-- ══════════ پیشنهاد ویژه ══════════ -->
+<section class="section special" id="special">
+  <div class="container">
+    <div class="special__card">
+      <div class="special__text">
+        <span class="pill pill--dark">⏰ پیشنهاد محدود</span>
+        <h2>آلبوم چرمی دست‌دوز — ۲۰٪ تخفیف</h2>
+        <p>تا پایان شمارش معکوس، روی تمام آلبوم‌های چرمی سری «نوستالژی» تخفیف ویژه اعمال می‌شود.</p>
+        <div class="countdown" id="countdown">
+          <div class="countdown__box"><strong id="cd-h">۰۲</strong><span>ساعت</span></div>
+          <div class="countdown__box"><strong id="cd-m">۳۰</strong><span>دقیقه</span></div>
+          <div class="countdown__box"><strong id="cd-s">۰۰</strong><span>ثانیه</span></div>
+        </div>
+        <a href="#products" class="btn btn--primary">مشاهده آلبوم‌ها</a>
+      </div>
+      <div class="special__art" aria-hidden="true"><div class="special__album"></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ محصولات ══════════ -->
+<section class="section section--products" id="products">
+  <div class="container">
+    <div class="section__head">
+      <h2 class="section__title">محصولات فروشگاه</h2>
+      <p class="section__sub">فیلتر، جستجو و مرتب‌سازی هوشمند</p>
+    </div>
+    <div class="toolbar">
+      <div class="chips" id="filterChips"></div>
+      <div class="toolbar__right">
+        <span class="result-count" id="resultCount"></span>
+        <div class="select-wrap">
+          <select id="sortSelect" aria-label="مرتب‌سازی">
+            <option value="featured">پیشنهاد ما</option>
+            <option value="price-asc">ارزان‌ترین</option>
+            <option value="price-desc">گران‌ترین</option>
+            <option value="rating">بیشترین امتیاز</option>
+          </select>
+        </div>
+      </div>
+    </div>
+    <div class="product-grid" id="productGrid"></div>
+    <div class="empty" id="emptyState" hidden>
+      <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+      <h3>محصولی یافت نشد</h3>
+      <p>عبارت جستجو یا فیلترها را تغییر دهید.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ اسلایدر منتخب ══════════ -->
+<section class="section featured" id="featured">
+  <div class="container">
+    <div class="section__head section__head--row">
+      <div>
+        <h2 class="section__title">منتخب سردبیر</h2>
+        <p class="section__sub">پیشنهادهای ویژه فروشگاه 110</p>
+      </div>
+      <div class="slider-nav">
+        <button class="icon-btn" id="prevSlide" aria-label="قبلی"><svg viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></svg></button>
+        <button class="icon-btn" id="nextSlide" aria-label="بعدی"><svg viewBox="0 0 24 24"><path d="M9 18l6-6-6-6"/></svg></button>
+      </div>
+    </div>
+    <div class="featured-track-wrap">
+      <div class="featured-track" id="featuredTrack"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ داستان برند ══════════ -->
+<section class="section story" id="story">
+  <div class="container story__inner">
+    <div class="story__media" aria-hidden="true">
+      <div class="story__frame"></div>
+      <div class="story__badge">۱۸<br><small>سال تجربه</small></div>
+    </div>
+    <div class="story__content">
+      <span class="pill">✦ داستان ما</span>
+      <h2 class="section__title">از یک کارگاه کوچک تا گالری خاطرات</h2>
+      <p>فروشگاه 110 از سال ۱۳۸۶ با یک کارگاه کوچک نجاری آغاز شد؛ جایی که هر قاب با دست تراشیده می‌شد و هر آلبوم با دقت دوخته می‌شد. امروز همان وسواس دست‌ساز را با طراحی مدرن و متریال درجه‌یک ترکیب کرده‌ایم.</p>
+      <ul class="story__list">
+        <li><span>✓</span> چوب‌های پایدار و رنگ‌های گیاهی</li>
+        <li><span>✓</span> شیشه ضدخش و ضد UV برای حفظ رنگ عکس</li>
+        <li><span>✓</span> دوخت دستی آلبوم‌های چرمی</li>
+        <li><span>✓</span> امکان سفارشی‌سازی ابعاد و چاپ</li>
+      </ul>
+      <a href="#features" class="btn btn--ghost">خدمات ما</a>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ ویژگی‌ها ══════════ -->
+<section class="section features" id="features">
+  <div class="container">
+    <div class="feature-grid">
+      <div class="feature"><div class="feature__icon">🚚</div><h4>ارسال ایمن</h4><p>بسته‌بندی ضدضربه و ارسال به سراسر کشور</p></div>
+      <div class="feature"><div class="feature__icon">🛡️</div><h4>ضمانت اصالت</h4><p>تضمین کیفیت متریال و شیشه ضدخش</p></div>
+      <div class="feature"><div class="feature__icon">✂️</div><h4>سفارشی‌سازی</h4><p>چاپ عکس و ابعاد دلخواه شما</p></div>
+      <div class="feature"><div class="feature__icon">↩️</div><h4>۷ روز بازگشت</h4><p>امکان مرجوعی بدون قید و شرط</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ گالری الهام ══════════ -->
+<section class="section gallery" id="gallery">
+  <div class="container">
+    <div class="section__head">
+      <h2 class="section__title">الهام بگیرید</h2>
+      <p class="section__sub">قاب‌ها در فضای واقعی</p>
+    </div>
+    <div class="gallery-grid">
+      <div class="gallery__item gallery__item--tall"><div class="gallery__img gallery__img--1"></div></div>
+      <div class="gallery__item"><div class="gallery__img gallery__img--2"></div></div>
+      <div class="gallery__item"><div class="gallery__img gallery__img--3"></div></div>
+      <div class="gallery__item gallery__item--wide"><div class="gallery__img gallery__img--4"></div></div>
+      <div class="gallery__item"><div class="gallery__img gallery__img--5"></div></div>
+      <div class="gallery__item"><div class="gallery__img gallery__img--6"></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ نظرات ══════════ -->
+<section class="section testimonials" id="testimonials">
+  <div class="container">
+    <div class="section__head">
+      <h2 class="section__title">مشتریان ما چه می‌گویند</h2>
+      <p class="section__sub">بیش از ۲٬۴۰۰ سفارش موفق</p>
+    </div>
+    <div class="testi-grid" id="testiGrid"></div>
+  </div>
+</section>
+
+<!-- ══════════ سوالات متداول ══════════ -->
+<section class="section faq" id="faq">
+  <div class="container faq__inner">
+    <div class="faq__head">
+      <span class="pill">✦ سوالات متداول</span>
+      <h2 class="section__title">پاسخ سوال‌های شما</h2>
+      <p class="section__sub">اگر پاسخ خود را پیدا نکردید، با پشتیبانی تماس بگیرید.</p>
+    </div>
+    <div class="accordion" id="accordion"></div>
+  </div>
+</section>
+
+<!-- ══════════ خبرنامه ══════════ -->
+<section class="section newsletter" id="newsletter">
+  <div class="container">
+    <div class="newsletter__inner">
+      <div>
+        <h2 class="section__title">از تخفیف‌ها باخبر شوید</h2>
+        <p class="section__sub">عضویت در خبرنامه و دریافت کد تخفیف ۱۰٪ برای اولین خرید.</p>
+      </div>
+      <form class="newsletter__form" id="newsletterForm">
+        <input type="email" placeholder="ایمیل شما" required aria-label="ایمیل">
+        <button class="btn btn--primary" type="submit">عضویت</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ فوتر ══════════ -->
+<footer class="footer" id="footer">
+  <div class="container footer__inner">
+    <div class="footer__col footer__brand">
+      <a href="#" class="logo">
+        <span class="logo__mark">
+          <svg viewBox="0 0 32 32"><rect x="4" y="4" width="24" height="24" rx="3"/><rect x="9" y="9" width="14" height="14" rx="1.5"/><circle cx="16" cy="16" r="3"/></svg>
+        </span>
+        <span class="logo__text">فروشگاه 110<small>قاب، آلبوم و محصولات هنری</small></span>
+      </a>
+      <p>فروشگاه تخصصی قاب عکس و آلبوم دست‌ساز. خاطرات را زیباتر نگه دارید.</p>
+      <div class="socials">
+        <a href="#" aria-label="اینستاگرام">ig</a>
+        <a href="#" aria-label="تلگرام">tg</a>
+        <a href="#" aria-label="واتساپ">wa</a>
+      </div>
+    </div>
+    <div class="footer__col">
+      <h4>دسترسی سریع</h4>
+      <a href="#products">محصولات</a>
+      <a href="#special">پیشنهاد ویژه</a>
+      <a href="#categories">دسته‌بندی‌ها</a>
+      <a href="#story">درباره ما</a>
+    </div>
+    <div class="footer__col">
+      <h4>پشتیبانی</h4>
+      <a href="#faq">سوالات متداول</a>
+      <a href="#">شرایط ارسال</a>
+      <a href="#">بازگشت کالا</a>
+      <a href="#">حریم خصوصی</a>
+    </div>
+    <div class="footer__col">
+      <h4>ارتباط با ما</h4>
+      <p>۰۲۱-۹۱۰۰ ۲۴۰۰</p>
+      <p>info@ghabkhane.ir</p>
+      <p>تهران، خیابان ولیعصر، پلاک ۱۲</p>
+    </div>
+  </div>
+  <div class="footer__bottom"><div class="container">© ۱۴۰۵ فروشگاه 110 — تمام حقوق محفوظ است.</div></div>
+</footer>
+
+<!-- ══════════ سبد خرید ══════════ -->
+<div class="overlay" id="overlay"></div>
+<aside class="cart-drawer" id="cartDrawer" aria-hidden="true">
+  <div class="cart-drawer__head">
+    <h3>سبد خرید</h3>
+    <button class="icon-btn" id="closeCart" aria-label="بستن"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  </div>
+  <div class="cart-drawer__body" id="cartItems"></div>
+  <div class="cart-drawer__foot">
+    <div class="cart-row"><span>جمع کل</span><strong id="cartTotal">۰ تومان</strong></div>
+    <div class="cart-row cart-row--muted"><span>هزینه ارسال</span><span>محاسبه در مرحله بعد</span></div>
+    <button class="btn btn--primary btn--block" id="checkoutBtn">ادامه فرآیند خرید</button>
+  </div>
+</aside>
+
+<!-- ══════════ مودال محصول ══════════ -->
+<div class="modal" id="modal" aria-hidden="true">
+  <div class="modal__backdrop" data-close-modal></div>
+  <div class="modal__box" role="dialog" aria-modal="true">
+    <button class="icon-btn modal__close" data-close-modal aria-label="بستن"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    <div id="modalContent"></div>
+  </div>
+</div>
+
+<!-- ══════════ توست ══════════ -->
+<div class="toast" id="toast"></div>
+
+<script src="script.js" defer></script>
+</body>
+</html>
